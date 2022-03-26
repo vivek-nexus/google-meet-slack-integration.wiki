@@ -1,0 +1,1 @@
+<img src="https://raw.githubusercontent.com/yakshaG/gmeet-slack-integration/main/icon.png" />
