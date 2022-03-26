@@ -1,3 +1,4 @@
+# Version 0.0.8
 ### Beautification of the UI and package name
 We added subtle backgrounds and unified the color palette across the extension. The package is now called GMeet - Slack integration, for better understanding.
 
