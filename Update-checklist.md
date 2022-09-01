@@ -13,6 +13,7 @@
   - Shows an additional prompt to `Just leave the call` or `End meeting for everyone`
 - Link created by someone else
 - Link created by someone else and you need to `Ask to join`
+- Links with additional features enabled, such as recording
 - Meetings of various lengths (10s, 1min, 5min, 10min, 30min)
 
 
