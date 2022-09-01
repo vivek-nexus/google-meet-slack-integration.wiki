@@ -37,6 +37,11 @@
   - With colons before and after
   - Without colons before and after
 
+## Pre-meeting status
+- With no status when you join the meeting
+- With some custom status and expiry, when you join the meeting
+- With status stuck from a previous meeting (compare status text only)
+
 ---
 
 ## Extension status
