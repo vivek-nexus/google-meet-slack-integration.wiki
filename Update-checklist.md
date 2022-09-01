@@ -14,6 +14,7 @@
 - Link created by someone else
 - Link created by someone else and you need to `Ask to join`
 - Links with additional features enabled, such as recording
+- Links with a meeting name and without meeting name
 - Meetings of various lengths (10s, 1min, 5min, 10min, 30min)
 
 
