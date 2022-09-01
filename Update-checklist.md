@@ -17,6 +17,10 @@
 - Links with a meeting name and without a meeting name
 - Meetings of various lengths (10s, 1min, 5min, 10min, 30min)
 
+## Google Meet settings
+- With timers enabled (go to home scrren after 60s, auto exit empty meetings)
+- Tab is left open after the call or closed every time or Google Meet is installed as a desktop app
+
 
 --- 
 
