@@ -45,6 +45,7 @@
 - With no status when you join the meeting
 - With some custom status and expiry, when you join the meeting
 - With status stuck from a previous meeting (compare status text only)
+- Status valid/invalid at the time of meeting exit
 
 ---
 
