@@ -65,4 +65,4 @@
 ---
 
 ## Known bugs
-- Joining back to back meetings that are super short
+- ~Joining back to back meetings that are super short~
