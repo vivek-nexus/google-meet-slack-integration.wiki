@@ -1,3 +1,3 @@
 <p align="center">
-  <img width="64px" src="https://raw.githubusercontent.com/vivek-nexus/gmeet-slack-integration/main/icon.png" />
+  <img width="64px" src="https://ejnana.github.io/gmeet-slack-integration-status/icon.png" />
 </p>
