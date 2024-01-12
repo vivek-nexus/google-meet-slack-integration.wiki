@@ -20,6 +20,7 @@
 ## Google Meet settings
 - With timers enabled (go to home scrren after 60s, auto exit empty meetings)
 - Tab is left open after the call or closed every time or Google Meet is installed as a desktop app
+- Picture in picture mode
 
 
 --- 
@@ -46,6 +47,7 @@
 - With some custom status and expiry, when you join the meeting
 - With status stuck from a previous meeting (compare status text only)
 - Status valid/invalid at the time of meeting exit
+- Status without any expiry
 
 ---
 
